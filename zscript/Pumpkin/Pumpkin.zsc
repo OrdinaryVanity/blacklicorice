@@ -1,0 +1,31 @@
+Class Pumpkin : Actor {
+	Default {
+		//$Category Halloween
+		+NOINTERACTION;
+		-SOLID;
+		Radius 10;
+		Height 16;
+		Tag "Pumpkin";
+	}
+	
+	States
+	{
+		Spawn:
+		PMKN A -1;
+		Stop;
+	}
+}
+
+Class PumpkinCarved : Pumpkin {
+	Default {
+		//$Category Halloween
+		Tag "PumpkinCarved";
+	}
+	
+	States
+	{
+		Spawn:
+		PKCV A 1 A_AttachLightDef("PumpkinGlow", "PumpkinGlow");
+		Loop;
+	}
+}

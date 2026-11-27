@@ -1,0 +1,14 @@
+Class StoneHand : Actor {
+	Default {
+		+SOLID;
+		Radius 16;
+		Height 10;
+		//$Category Halloween
+		}
+	
+	States {
+		Spawn:
+			STNH A -1;
+			Stop;
+	}
+}

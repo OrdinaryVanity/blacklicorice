@@ -1,0 +1,34 @@
+Class EvilEyeX : EvilEye replaces EvilEye { // Code Veronica X!!!!
+	
+	int user_term; // ACS script number to terminate
+	Default {
+		-Invulnerable;
+		+Shootable;
+		Mass 100000;
+		Health 800;
+		PainChance 256;
+		PainSound "EEYEPAIN";
+		DeathSound "EEYEDETH";
+		ProjectilePassHeight 0;
+		}
+	
+	States {
+		Spawn:
+			CEYE ABCB 6 Bright;
+			Loop;
+		Pain:
+			EYEP A 1 Bright A_Pain();
+			EYEP BCDEFGHIJKLMNOPQRSTUV 1 Bright;
+			Goto Spawn;
+		Death:
+			TNT1 A 0 ACS_NamedExecute("StopTeleporter", 0, user_term);
+			EYED A 1 Bright A_Scream();
+			EYED BCDEFGHIJKLMNO 2 Bright;
+			Stop;
+		XDeath:
+			TNT1 A 0 ACS_NamedExecute("StopTeleporter", 0, user_term);
+			EYED A 1 Bright A_Scream();
+			EYED BCDEFGHIJKLMNO 2 Bright;
+			Stop;
+	}
+}

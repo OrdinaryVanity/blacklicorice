@@ -1,0 +1,23 @@
+sprite MSH3A0, 1, 1 { Patch TNT1A0, 0, 0 } //Mushroom Cluster
+sprite MSH4A0, 1, 1 { Patch TNT1A0, 0, 0 } //Mushroom
+sprite PMKNA0, 1, 1 { Patch TNT1A0, 0, 0 } //Pumpkin
+sprite PKCVA0, 1, 1 { Patch TNT1A0, 0, 0 } //PumpkinCarved
+sprite STNHA0, 1, 1 { Patch TNT1A0, 0, 0 } //StoneHand
+sprite COFNA0, 1, 1 { Patch TNT1A0, 0, 0 } //Coffin
+sprite CFNOA0, 1, 1 { Patch TNT1A0, 0, 0 } //Open Coffin
+sprite LFPLA0, 1, 1 { Patch TNT1A0, 0, 0 } //Leafpile
+sprite WEBAA0, 1, 1 { Patch TNT1A0, 0, 0 } //Cobwebs
+sprite WEBBA0, 1, 1 { Patch TNT1A0, 0, 0 } //Cobwebs
+sprite WEBCA0, 1, 1 { Patch TNT1A0, 0, 0 } //Cobwebs
+sprite WEBDA0, 1, 1 { Patch TNT1A0, 0, 0 } //Cobwebs
+sprite WEBEA0, 1, 1 { Patch TNT1A0, 0, 0 } //Cobwebs
+sprite WEBFA0, 1, 1 { Patch TNT1A0, 0, 0 } //Cobwebs
+sprite SKLLA0, 1, 1 { Patch TNT1A0, 0, 0 } //Skull
+
+Sprite BRRYA0, 223, 547
+{
+    XScale 12.0
+    YScale 12.0
+    Patch BRRYA0, 0, 0
+	Offset 106, 545
+}

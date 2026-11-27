@@ -1,0 +1,18 @@
+Version "5.0.3"
+
+#include "zscript/Mushrooms/Mushrooms.zsc"
+#include "zscript/Pumpkin/Pumpkin.zsc"
+#include "zscript/Props/EvilEye.zsc"
+#include "zscript/Props/StoneHand.zsc"
+#include "zscript/Props/Coffin.zsc"
+#include "zscript/Xtras/Barry.zsc"
+
+//themistercat commissions
+#include "zscript/themistercat/skull.zs"
+#include "zscript/themistercat/leafpile.zs"
+#include "zscript/themistercat/cobwebs.zs"
+
+//Realm667
+//Blood Ghost
+#include "zscript/Monsters/BloodGhost.zsc"
+#include "zscript/Monsters/Shadow.zsc"

@@ -1,0 +1,32 @@
+Class GreenMushrooms : Actor {
+	Default {
+		//$Category Halloween
+		+NOINTERACTION;
+		-SOLID;
+		Tag "Green Mushroom Cluster";
+	}
+	
+	States
+	{
+		Spawn:
+		MSH3 A 1 A_AttachLightDef("GreenMushroomLight", "GreenMushrooms");
+		Loop;
+	}
+}
+
+Class GreenMushroom : Actor
+{
+	Default {
+		//$Category Halloween
+		+NOINTERACTION;
+		-SOLID;
+		Tag "Green Mushroom";
+	}
+	
+	States
+	{
+		Spawn:
+		MSH4 A 1 A_AttachLightDef("GreenMushroomLight2", "GreenMushrooms");
+		Loop;
+	}
+}

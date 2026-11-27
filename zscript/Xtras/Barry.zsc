@@ -1,0 +1,23 @@
+class BarryBurton : Actor {
+	Default { 
+		//$Category Halloween
+		+SOLID;
+		Radius 8;
+		Height 48;
+	}
+ 	
+	override bool Used (Actor user)
+    {
+		A_StartSound("BARRYQTE", CHAN_BODY);
+		if (user && user.GiveBody(100))
+        {
+            return true; 
+        }
+        return false; 
+    }
+	
+	States { 
+		Spawn: BRRY A 1; 
+		Loop; 
+	} 
+}

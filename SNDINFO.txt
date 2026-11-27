@@ -1,0 +1,45 @@
+SCARY1	SCARY1 //DSITMBK slowed down for creepy
+EEYEPAIN EEYEPAIN //Pain sound for my EvilEye
+EEYEDETH EEYEDETH //Death sound for my EvilEye
+
+STNSWTCH STNSWTCH //Stone sound
+doors/stoneswitch    STNSWTCH
+
+BORNDEAD BORNDEAD //Born Dead by Death, found on Midi Death
+
+//Barry Quotes
+BARRY1 BARRY1
+BARRY2 BARRY2
+BARRY3 BARRY3
+BARRY4 BARRY4
+BARRY5 BARRY5
+BARRY6 BARRY6
+BARRY7 BARRY7
+BARRY8 BARRY8
+
+$random BARRYQTE { 
+	BARRY1 BARRY2 BARRY3 BARRY4
+	BARRY5 BARRY6 BARRY7 BARRY8
+}
+
+//Realm667 Blood Ghost
+WATTACK		WATTACK
+WDEATH		WDEATH
+WHIT		WHIT
+WIDLE1		WIDLE1
+WIDLE2		WIDLE2
+WPAIN		WPAIN
+WSIGHT		WSIGHT
+WHIT2		WHIT2
+
+$RANDOM WIDLE { WIDLE1 WIDLE2 }
+
+//Realm667 Shadow
+$random Shadow/active { act1 act2 }
+act1			SHDACT1
+act2			SHDACT2
+$random Shadow/pain { pain1 pain2 }
+pain1			SHDPAIN1
+pain2			SHDPAIN2
+Shadow/attack		SHDATTAK
+Shadow/death		SHDDEATH

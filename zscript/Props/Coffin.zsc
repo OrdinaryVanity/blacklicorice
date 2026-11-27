@@ -1,0 +1,21 @@
+Class Coffin : Actor {
+	Default {
+		//$Category Halloween
+		+SOLID
+		+NOGRAVITY
+		}
+	
+	States {
+		Spawn:
+			COFN A -1;
+			Stop;
+	}
+}
+
+Class CoffinOpen : Coffin {
+	States {
+		Spawn:
+			CFNO A -1;
+			Stop;
+	}
+}
