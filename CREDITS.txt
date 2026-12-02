@@ -35,4 +35,4 @@ Texture: Barry Burton (procedurally generated in Blender)
 
 --Coffin credits--
 Author: Barry Burton
-Textures: Blenderkit
+Textures: Blenderkit 
