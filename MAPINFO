@@ -1,0 +1,32 @@
+DoomEdNums {
+	10000 = "GreenMushroom"
+	10001 = "GreenMushrooms"
+	10002 = "Pumpkin"
+	10003 = "PumpkinCarved"
+	10004 = "StoneHand"
+	10005 = "Coffin"
+	10006 = "CoffinOpen"
+	10007 = "BarryBurton"
+	
+	//themistercat commissions
+	12345 = "HalloweenSkull"
+	12346 = "HalloweenSkull_NoJaw"
+	12347 = "Leafpile"
+	12350 = "Cobweb1"
+	12351 = "Cobweb2"
+	12352 = "Cobweb3"
+	12353 = "Cobweb4"
+	12354 = "Cobweb5"
+	12355 = "Cobweb6"
+	
+	//Realm667
+	12356 = "BloodGhost"
+	12357 = "Shadow"
+}
+
+map MAP01 "Black Licorice"
+{
+    next = "MAP02"
+    music = "BORNDEAD"
+	sky1 = "PURPSKY6", 0.02
+}
